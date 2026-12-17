@@ -1,0 +1,62 @@
+[
+  {
+    "id": "case-5-tl-1",
+    "caseId": "case-5",
+    "date": "2026-10-11",
+    "time": "23:00",
+    "title": "First Hollowgate fire",
+    "description": "Warehouse Unit 3 burns. Classified as accidental electrical fault by Chief Byrne.",
+    "kind": "status",
+    "peopleInvolved": "Fire service, Douglas Byrne"
+  },
+  {
+    "id": "case-5-tl-2",
+    "caseId": "case-5",
+    "date": "2026-11-20",
+    "time": "22:15",
+    "title": "Okafor logs \"maintenance vans\"",
+    "description": "Samuel Okafor logs strange maintenance vans arriving after midnight — the entry that would cost him his life.",
+    "kind": "breakthrough",
+    "peopleInvolved": "Samuel Okafor"
+  },
+  {
+    "id": "case-5-tl-3",
+    "caseId": "case-5",
+    "date": "2026-11-24",
+    "time": "17:00",
+    "title": "Wills reports Okafor",
+    "description": "Deacon Wills files a report accusing Okafor of taking money to ignore the vans.",
+    "kind": "incident",
+    "peopleInvolved": "Deacon Wills"
+  },
+  {
+    "id": "case-5-tl-4",
+    "caseId": "case-5",
+    "date": "2026-11-25",
+    "time": "00:40",
+    "title": "Vans arrive at Unit 12",
+    "description": "The van fragment in the surviving logbook page suggests vans arrived at Unit 12 at 00:40.",
+    "kind": "incident",
+    "peopleInvolved": "Unknown"
+  },
+  {
+    "id": "case-5-tl-5",
+    "caseId": "case-5",
+    "date": "2026-11-25",
+    "time": "01:05",
+    "title": "Unit 12 fire ignites",
+    "description": "Accelerant poured along the loading bay ignites. Okafor is on patrol in the east stairwell.",
+    "kind": "incident",
+    "peopleInvolved": "Unknown, Samuel Okafor"
+  },
+  {
+    "id": "case-5-tl-6",
+    "caseId": "case-5",
+    "date": "2026-11-25",
+    "time": "01:30",
+    "title": "Byrne on scene",
+    "description": "Fire Chief Byrne arrives unusually fast for a night call — the first senior officer on scene.",
+    "kind": "status",
+    "peopleInvolved": "Douglas Byrne"
+  }
+]

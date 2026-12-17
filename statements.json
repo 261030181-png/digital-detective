@@ -1,0 +1,38 @@
+[
+  {
+    "id": "case-5-st-1",
+    "caseId": "case-5",
+    "speaker": "Ruth Holloway",
+    "speakerType": "suspect",
+    "statement": "I inspected those buildings because the law requires it. If they burn after I leave, that is coincidence, not culpability.",
+    "context": "Voluntary interview, counsel present",
+    "recordedDate": "2026-11-28"
+  },
+  {
+    "id": "case-5-st-2",
+    "caseId": "case-5",
+    "speaker": "Victor Osei",
+    "speakerType": "witness",
+    "statement": "I told the council about those vans four times. My cameras saw everything and my cameras never lie.",
+    "context": "Formal witness statement",
+    "recordedDate": "2026-11-27"
+  },
+  {
+    "id": "case-5-st-3",
+    "caseId": "case-5",
+    "speaker": "Deacon Wills",
+    "speakerType": "suspect",
+    "statement": "Samuel was a good man. I reported him because the vans were real and he took money to ignore them.",
+    "context": "Interview, no counsel",
+    "recordedDate": "2026-11-30"
+  },
+  {
+    "id": "case-5-st-4",
+    "caseId": "case-5",
+    "speaker": "Douglas Byrne",
+    "speakerType": "suspect",
+    "statement": "Thirty-four years and four electrical faults in one district? I signed what the analysis told me. The analysis was wrong. I will carry that to my grave.",
+    "context": "Interview, retiring in 3 months",
+    "recordedDate": "2026-12-01"
+  }
+]

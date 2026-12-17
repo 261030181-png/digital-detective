@@ -1,0 +1,11 @@
+{
+  "culpritId": "case-5-sus-2",
+  "culpritName": "Ruth Holloway",
+  "explanation": "Ruth Holloway, the fire-safety inspector, is the arsonist. The accelerant is a specialist foam only used by certified inspectors, the maintenance vans in Okafor's logbook belong to her firm, and every burned warehouse was one she had inspected within two weeks of the fire. Her broker partner handled every collapsed sale and insurance claim. Samuel Okafor flagged her vans and paid with his life; the missing logbook page was the record of her van's plate number.",
+  "keyClues": [
+    "Specialist foam accelerant only used by certified fire inspectors",
+    "Every burned warehouse was inspected by Holloway within two weeks of its fire",
+    "Maintenance vans in Okafor's logbook belong to Holloway's firm",
+    "The same broker (Holloway's partner) handled every collapsed sale and claim"
+  ]
+}

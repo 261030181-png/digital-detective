@@ -1,0 +1,24 @@
+{
+  "id": "case-5",
+  "title": "The Hollowgate Arsons",
+  "codename": "OPERATION HOLLOW-ANCHOR",
+  "status": "active",
+  "priority": "high",
+  "classification": "CONFIDENTIAL",
+  "incident": "Fifth warehouse fire in fourteen months at the Hollowgate industrial estate, this time claiming the life of a night watchman. All five fires share an identical accelerant signature.",
+  "location": "Hollowgate Industrial Estate, Unit 12",
+  "incidentDate": "2026-11-25",
+  "initialReport": "Okafor was found in the east stairwell of Unit 12, overcome by smoke. The fire was started with an accelerant poured along the loading bay — the same signature as the four previous fires. His logbook for the night is missing its final page.",
+  "leadInvestigator": "R. Vance",
+  "progress": 57,
+  "lastActivity": "3 d ago",
+  "keyQuestion": "Who is the Hollowgate arsonist?",
+  "hints": [
+    "All five fires hit warehouses about to be sold — each sale collapsed after the fire, and the same insurance broker handled every claim.",
+    "Okafor's logbook mentions \"maintenance vans after midnight\" — the vans belong to a fire-safety inspection firm.",
+    "The accelerant is a specialist foam used only by professional fire-safety inspectors — the arsonist inspects the buildings before burning them."
+  ],
+  "opened": "2026-11-25",
+  "summary": "Serial warehouse arsons across the Hollowgate industrial estate, escalating to murder when a watchman interrupted the fifth fire.",
+  "backstory": "Every targeted warehouse was undervalued by a single broker who then handled the claim. The fire-safety inspection firm that serviced all five sites has one inspector who never signed the visitors' log."
+}
