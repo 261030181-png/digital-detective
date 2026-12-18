@@ -16,3 +16,6 @@ export function ErrorBlock({ message }: { message: string }) {
     </div>
   );
 }
+export default function Loading() {
+  return <LoadingBlock />;
+}
